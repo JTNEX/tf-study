@@ -1,0 +1,15 @@
+# .gitignore
+
+# 隠しフォルダ（ライブラリなど）
+.terraform/
+.terraform.lock.hcl
+
+# 状態管理ファイル（絶対に上げない！ここには生パスワードが含まれます）
+*.tfstate
+*.tfstate.backup
+
+# 変数ファイル
+*.tfvars
+
+# クラッシュログ
+crash.log
